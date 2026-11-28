@@ -88,3 +88,8 @@ target/
 
 # Virtual environment
 .venv/
+
+# Personal footage, generated output and downloaded models
+videos/
+outputs/
+models/
