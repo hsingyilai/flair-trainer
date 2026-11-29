@@ -56,6 +56,7 @@ wrong place, so check the video itself.
 ## Filming tips
 
 - Keep the camera still.
+- Face the camera as you start your flair.
 - Keep your whole body in the frame for the entire move, with no one else in it.
 - Use good light. Filming at 60 fps should reduce motion blur.
 - If the output looks washed out, turn off HDR video in your camera settings.
